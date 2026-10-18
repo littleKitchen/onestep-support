@@ -22,4 +22,4 @@ For help, email [cheyuxuanll@gmail.com](mailto:cheyuxuanll@gmail.com).
 
 ## Privacy
 
-Read the [OneStep ADHD Privacy Policy](PRIVACY.md).
+Read the [OneStep ADHD Privacy Policy](Privacy.md).
